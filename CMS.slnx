@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Data/">
+    <Project Path="Data/Data.csproj" Id="d9d514b9-71ea-44c4-96d5-fec4ba768ad2" />
+  </Folder>
+  <Folder Name="/UI/">
+    <Project Path="CMS-UI/CMS-UI.csproj" Id="abc6844b-f634-4539-8207-961641213560" />
+  </Folder>
+</Solution>
